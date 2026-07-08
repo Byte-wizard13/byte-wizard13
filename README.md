@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### 🛠️ माझे DevOps टूल्स आणि टेक्नॉलॉजीज:
+
+![Linux](https://shields.io)
+![Docker](https://shields.io)
+![Kubernetes](https://shields.io)
+![AWS](https://shields.io)
+![Jenkins](https://shields.io)
+
+### 📊 गिटहब आकडेवारी:
+![Your GitHub Stats](https://vercel.app)
