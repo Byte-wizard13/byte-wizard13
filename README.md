@@ -1,4 +1,4 @@
-# Hi, I'm Shivaji Suryawanshi | Senior Cloud DevSecOps Engineer 👋
+# Hi, I'm Shivaji K. Suryawanshi | Senior Cloud DevSecOps Engineer 👋
 
 Production-focused Cloud & DevOps Engineer specializing in Infrastructure as Code (IaC), GitOps Automation, Shift-Left Container Security, and High-Availability Application Scaling.
 
